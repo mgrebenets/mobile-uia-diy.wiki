@@ -5,6 +5,7 @@ Abbreviations
 - _DYI_ - Do It Yourself
 - _OS_ - Operating System
 - _OS X_ - Correctly pronounced as "Oh Es Ten"
+- _IDE_ - Integrated Development Environment
 - _SDK_ - Software Development Kit
 - _CLI_ - Command Line Interface
 - _API_ - Application Programming Interface
