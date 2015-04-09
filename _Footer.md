@@ -9,3 +9,8 @@ Abbreviations
 - _SDK_ - Software Development Kit
 - _CLI_ - Command Line Interface
 - _API_ - Application Programming Interface
+- _GUI_ - Graphical User Interface
+- _JVM_ - Java Virtual Machine
+- _RVM_ - Ruby Version Management
+- _SCM_ - Source Control Management
+- _VCS_ - Version Control System
