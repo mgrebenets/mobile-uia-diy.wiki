@@ -11,6 +11,7 @@ Abbreviations
 - _API_ - Application Programming Interface
 - _GUI_ - Graphical User Interface
 - _JVM_ - Java Virtual Machine
+- _JDK_ - Java Development Kit
 - _RVM_ - Ruby Version Management
 - _SCM_ - Source Control Management
 - _VCS_ - Version Control System
